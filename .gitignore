@@ -1,0 +1,35 @@
+# Build output
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# Maven wrapper (optional — remove if you add one)
+.mvn/
+
+# Environment / secrets — NEVER commit these
+application-local.properties
+.env
+*.pem
+*.key
+*.p12
+*.jks
+
+# Native libraries (platform-specific, built locally)
+native/libs/*.so
+native/libs/*.dylib
+native/libs/*.dll
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
